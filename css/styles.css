@@ -1,0 +1,106 @@
+/* --- Сброс и базовые настройки --- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background-color: #ecf0f1;
+    color: #2c3e50;
+}
+
+.page-header__title {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* --- Панели --- */
+.panel {
+    background-color: #ffffff;
+    border: 1px solid #d5dbdb;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.panel__title {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+/* --- Кнопки --- */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.btn {
+    padding: 8px 14px;
+    border: 1px solid #2980b9;
+    background-color: #3498db;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #2980b9;
+}
+
+/* --- Счётчик --- */
+.counter {
+    margin: 0 0 16px;
+    font-weight: bold;
+    color: #7f8c8d;
+}
+
+/* --- Карточки датчиков --- */
+.sensor-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.sensor-card {
+    flex: 1 1 220px;
+    border: 1px solid #d5dbdb;
+    border-left: 4px solid #1abc9c;
+    padding: 12px;
+    background-color: #ffffff;
+}
+
+.sensor-card--new {
+    border-left-color: #f39c12;
+}
+
+.sensor-card__name {
+    margin: 0 0 8px;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #7f8c8d;
+}
+
+.sensor-card__value {
+    margin: 0 0 6px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.sensor-card__threshold {
+    margin: 0;
+    font-size: 13px;
+    color: #e67e22;
+}
+
+/* --- Результаты --- */
+.results {
+    margin: 0;
+    padding-left: 20px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+}
