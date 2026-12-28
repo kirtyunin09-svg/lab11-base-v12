@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список датчиков с порогами | DOM</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1 class="page-header__title" id="main-title">Список датчиков с порогами</h1>
+    </header>
+
+    <main class="dashboard">
+        <section class="panel">
+            <h2 class="panel__title">Управление датчиками</h2>
+            <div class="controls">
+                <button class="btn" id="btn-add-end">Добавить в конец</button>
+                <button class="btn" id="btn-add-start">Добавить в начало</button>
+                <button class="btn" id="btn-remove-last">Удалить последний</button>
+                <button class="btn" id="btn-remove-first">Удалить первый</button>
+            </div>
+            <p class="counter" id="sensor-counter">Количество датчиков: 0</p>
+
+            <div class="sensor-list" id="sensor-list">
+                <article class="sensor-card">
+                    <h3 class="sensor-card__name">Температура</h3>
+                    <p class="sensor-card__value">42 °C</p>
+                    <p class="sensor-card__threshold">Порог: 60 °C</p>
+                </article>
+                <article class="sensor-card">
+                    <h3 class="sensor-card__name">Давление</h3>
+                    <p class="sensor-card__value">101 кПа</p>
+                    <p class="sensor-card__threshold">Порог: 120 кПа</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2 class="panel__title">Демонстрация выбора элементов</h2>
+            <ul class="results" id="selection-results"></ul>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
